@@ -361,6 +361,11 @@ footer p { max-width: 46em; }
 .soon-lock { display: inline-flex; align-items: center; gap: 7px; font: 700 13.5px var(--body); color: var(--navy); }
 .soon-cta { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
 .soon-cta p { margin: 0; max-width: 34em; color: var(--muted); font-size: 17px; }
+.learn-on { border-style: solid; border-color: var(--line); }
+.learn-on p { margin: 0; color: var(--muted); }
+.learn-on .btn { justify-self: start; margin-top: 6px; }
+.soon-pill.live { background: var(--navy); color: #fff; }
+.ltag-sm { margin: 0; font: 700 18px/1.3 var(--display); color: var(--navy); }
 @media (max-width: 920px) { .soon-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .soon-card .blur { transition: none; } }
 
@@ -442,7 +447,7 @@ footer .logo .lt, .gfoot .logo .lt { color: #e9a443; }
 footer .logo .lw .lt, .gfoot .logo .lw .lt { color: #e9a443; }
 .nav-links { gap: 20px; white-space: nowrap; }
 .nav-links a { white-space: nowrap; }
-@media (max-width: 1180px) { .nav-links { gap: 14px; font-size: 14px; } .nav-links a[href="#soon"], .nav-links a[href="#partners"] { display: none; } }
+@media (max-width: 1180px) { .nav-links { gap: 14px; font-size: 14px; } .nav-links a[href="#roadmap"], .nav-links a[href="#partners"] { display: none; } }
 @media (max-width: 960px) { .nav-links a:not(.btn) { display: none; } }
 @media (max-width: 379px) { .logo .lw .lt { display: none; } }
 </style>
@@ -457,7 +462,7 @@ footer .logo .lw .lt, .gfoot .logo .lw .lt { color: #e9a443; }
       <a href="#how">How it works</a>
       <a href="#paths">Career paths</a>
       <a href="#roadmap">Free roadmap</a>
-      <a href="#soon">Coming soon</a>
+      <a href="learn/">Learn</a>
       <a href="#partners">For universities</a>
       <a href="#contact">Contact</a>
       <a class="btn btn-saffron" href="#book">Book free counselling</a>
@@ -830,37 +835,34 @@ footer .logo .lw .lt, .gfoot .logo .lw .lt { color: #e9a443; }
 
 
 
-  <section class="soon" id="soon" aria-labelledby="soon-h">
+  <section class="soon" id="learn" aria-labelledby="learn-h">
     <div class="wrap">
       <div class="sec-head reveal">
-        <span class="eyebrow">Coming soon</span>
-        <h2 id="soon-h">Already working? Your next move is being mapped.</h2>
-        <p>Espiron Future is building something for professionals who want to grow, switch or get ahead. Here is a first look.</p>
+        <span class="eyebrow">Learn with Espiron</span>
+        <h2 id="learn-h">Prepare for govt exams, step by step.</h2>
+        <p>English, Reasoning, Maths and General Awareness, taught from the basics. Start with free daily practice and a free demo class.</p>
       </div>
       <div class="soon-grid">
-        <div class="soon-card">
-          <span class="soon-pill">Soon</span>
-          <h3>Which skill is worth learning next?</h3>
-          <p class="blur" aria-hidden="true">A short skill map built around your role, your field and where hiring is heading.</p>
-          <span class="soon-lock"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg> Unlocks soon</span>
+        <div class="soon-card learn-on">
+          <span class="soon-pill live">Open</span>
+          <h3>Govt exam preparation</h3>
+          <p>Foundation batches for exams after Class 12, with weekly tests and clear feedback.</p>
+          <a class="btn btn-navy" href="learn/">See what we teach</a>
+        </div>
+        <div class="soon-card learn-on">
+          <span class="soon-pill live">Free</span>
+          <h3>Daily practice and demo class</h3>
+          <p>A few questions every day on WhatsApp, and a free class to see how we teach.</p>
+          <a class="btn btn-saffron" href="#" data-wa data-msg="Hi Espiron Future, I would like to join the free demo class for govt exam preparation." target="_blank" rel="noopener">Join free demo class</a>
         </div>
         <div class="soon-card">
           <span class="soon-pill">Soon</span>
-          <h3>Thinking of switching fields?</h3>
-          <p class="blur" aria-hidden="true">A clear route from where you are now to the role you want, with the gaps shown.</p>
-          <span class="soon-lock"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg> Unlocks soon</span>
-        </div>
-        <div class="soon-card">
-          <span class="soon-pill">Soon</span>
-          <h3>Stuck at the same level?</h3>
-          <p class="blur" aria-hidden="true">Practical steps to move up, from the courses worth taking to the people worth meeting.</p>
-          <span class="soon-lock"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg> Unlocks soon</span>
+          <h3>Skills for new professionals</h3>
+          <p class="ltag-sm">Ready for day one. Built for what comes next.</p>
+          <a class="soon-lock" data-notify href="#" target="_blank" rel="noopener">Notify me on WhatsApp</a>
         </div>
       </div>
-      <div class="soon-cta">
-        <p>Be the first to know. Send one message and we will tell you the day it opens.</p>
-        <a class="btn btn-navy" data-notify href="#" target="_blank" rel="noopener">Notify me on WhatsApp</a>
-      </div>
+      <p class="note" style="margin-top:22px">Preparation helps you perform at your best. We never promise selection, rank or a job.</p>
     </div>
   </section>
 
@@ -1245,8 +1247,8 @@ var CONFIG = {
   var d = CONFIG.whatsapp, local = d.slice(-10);
   var pretty = "+" + d.slice(0, d.length - 10) + " " + local.slice(0, 5) + " " + local.slice(5);
   var hi = encodeURIComponent("Hi Espiron Future, I would like free career counselling.");
-  document.querySelectorAll("[data-wa]").forEach(function (a) { a.href = "https://wa.me/" + d + "?text=" + hi; });
-  var notify = encodeURIComponent("Hi Espiron Future, please notify me when the career growth programme for working professionals opens.");
+  document.querySelectorAll("[data-wa]").forEach(function (a) { var m = a.getAttribute("data-msg"); a.href = "https://wa.me/" + d + "?text=" + (m ? encodeURIComponent(m) : hi); });
+  var notify = encodeURIComponent("Hi Espiron Future, please notify me when Skills for New Professionals opens.");
   document.querySelectorAll("[data-notify]").forEach(function (a) { a.href = "https://wa.me/" + d + "?text=" + notify; });
   document.querySelectorAll("[data-tel]").forEach(function (a) { a.href = "tel:+" + d; });
   document.querySelectorAll("[data-phone]").forEach(function (s) { s.textContent = pretty; });

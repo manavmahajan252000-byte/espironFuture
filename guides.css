@@ -135,3 +135,24 @@ footer .logo .lt, .gfoot .logo .lt { color: #e9a443; }
 .logo .lw .lt { display: block; margin: 0; font-size: 11px; letter-spacing: .06em; color: #a8650b; white-space: nowrap; }
 footer .logo .lw .lt, .gfoot .logo .lw .lt { color: #e9a443; }
 @media (max-width: 379px) { .logo .lw .lt { display: none; } }
+
+/* Learn page */
+.leyebrow{display:inline-block;margin-top:18px;font:700 13px var(--body);letter-spacing:.12em;text-transform:uppercase;color:#b66a00}
+.leyebrow + h1{margin-top:8px}
+.lrow{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.lrow .btn-saffron+.btn-saffron{background:#fff;border-color:var(--navy);color:var(--navy)}
+.lgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:16px}
+.lcard{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.lcard h3{margin:0 0 6px;font-size:21px}
+.lcard p{margin:6px 0;color:var(--muted);font-size:16px}
+.lcard .lsub{color:var(--ink);font-weight:600;font-size:15px}
+.lsteps{list-style:none;counter-reset:s;padding:0;margin:16px 0;display:grid;gap:12px}
+.lsteps li{counter-increment:s;position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px 16px 62px;display:grid;gap:2px}
+.lsteps li::before{content:counter(s);position:absolute;left:16px;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:var(--navy);color:#fff;font:700 16px/34px var(--display);text-align:center}
+.lsteps span{color:var(--muted);font-size:15.5px}
+.lsoon{border:1.5px dashed #cfc7b4;background:var(--paper);border-radius:18px;padding:24px;margin-top:14px}
+.lpill{display:inline-block;font:700 11.5px var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--navy);background:rgba(233,164,67,.28);border-radius:999px;padding:5px 10px}
+.ltag{font:700 clamp(22px,3.4vw,30px)/1.2 var(--display);color:var(--navy);margin:12px 0 4px}
+.lsoon .row{display:flex;margin-top:14px}
+.gnav nav a[aria-current="page"]{opacity:1;font-weight:700}
+@media(max-width:640px){.lgrid{grid-template-columns:1fr}}
