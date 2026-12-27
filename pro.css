@@ -143,3 +143,20 @@
 .track h2 .mark { color: var(--navy); background: linear-gradient(transparent 68%, rgba(233,164,67,.4) 68%, rgba(233,164,67,.4) 92%, transparent 92%); padding: 0 4px; margin-inline: -4px; }
 .track-p h2 .mark { background: linear-gradient(transparent 68%, rgba(29,111,99,.28) 68%, rgba(29,111,99,.28) 92%, transparent 92%); }
 .hero.gate h1 .mark { background: linear-gradient(transparent 68%, rgba(233,164,67,.4) 68%, rgba(233,164,67,.4) 92%, transparent 92%); }
+
+/* ---- Upcoming AI training journey ---- */
+.aij { margin-top: 48px; background: var(--navy); color: #fff; border-radius: 26px; padding: 36px 34px; position: relative; overflow: hidden; }
+.aij::after { content: ""; position: absolute; right: -80px; top: -80px; width: 260px; height: 260px; border-radius: 50%; background: radial-gradient(circle, rgba(233,164,67,.35), transparent 65%); pointer-events: none; }
+.aij-pill { display: inline-block; font: 700 12px var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--navy); background: var(--saffron); border-radius: 999px; padding: 5px 12px; }
+.aij h3 { font-size: clamp(26px, 3.2vw, 36px); font-weight: 600; margin: 14px 0 0; color: #fff; line-height: 1.15; }
+.aij-lead { margin: 12px 0 0; max-width: 40em; color: #d6deee; font-size: 17px; }
+.aij-steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; position: relative; z-index: 1; }
+.aij-steps li { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; padding: 18px; }
+.aij-steps .st { font: 700 12px var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--saffron); }
+.aij-steps h4 { font: 600 18px var(--display); margin: 8px 0 6px; color: #fff; }
+.aij-steps p { margin: 0; font-size: 14.5px; color: #c9d4ea; }
+.aij-act { margin-top: 26px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; position: relative; z-index: 1; }
+.aij-act span { color: #c9d4ea; font-size: 14px; }
+.psec .aij { margin-top: 0; }
+@media (max-width: 920px) { .aij-steps { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .aij { padding: 28px 20px; } .aij-steps { grid-template-columns: 1fr; } }
